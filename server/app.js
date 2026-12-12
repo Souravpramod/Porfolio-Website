@@ -32,9 +32,9 @@ app.use(errorHandler);
 async function start() {
   try {
     await connectDB();
-    app.listen(config.port, () => {
-      console.log(`[server] http://localhost:${config.port} (${config.env})`);
-    });
+    app.listen(config.port, '0.0.0.0', () => {
+    console.log(`[server] running on port ${config.port} (${config.env})`);
+  });
   } catch (err) {
     console.error('[server] failed to start:', err.message);
     process.exit(1);
