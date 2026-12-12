@@ -1,0 +1,72 @@
+/* ============================================================
+   Design tokens — dark (primary) and light (deliberate) themes
+   ============================================================ */
+
+:root,
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --bg: #0b0d10;
+  --bg-elevated: #111318;
+  --surface: #15181e;
+  --surface-2: #1a1e25;
+  --overlay: rgba(11, 13, 16, 0.86);
+
+  /* Text */
+  --text: #eceff3;
+  --text-2: #9aa3b2;
+  --text-3: #5c6675;
+
+  /* Lines */
+  --line: rgba(255, 255, 255, 0.07);
+  --line-strong: rgba(255, 255, 255, 0.14);
+
+  /* Accent — restrained technical teal */
+  --accent: #5eead4;
+  --accent-strong: #2dd4bf;
+  --accent-soft: rgba(94, 234, 212, 0.12);
+  --accent-line: rgba(94, 234, 212, 0.35);
+
+  /* Status (contact form) */
+  --ok: #4ade80;
+  --warn: #fbbf24;
+  --err: #f87171;
+
+  /* Effects */
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-2: 0 8px 30px rgba(0, 0, 0, 0.45);
+  --grid-line: rgba(255, 255, 255, 0.05);
+  --glow: radial-gradient(ellipse 55% 42% at 50% 0%, rgba(94, 234, 212, 0.07), transparent 70%);
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  --bg: #fafafa;
+  --bg-elevated: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f1f2f4;
+  --overlay: rgba(250, 250, 250, 0.88);
+
+  --text: #17191d;
+  --text-2: #5a6270;
+  --text-3: #9aa1ac;
+
+  --line: rgba(15, 18, 24, 0.09);
+  --line-strong: rgba(15, 18, 24, 0.18);
+
+  --accent: #0d9488;
+  --accent-strong: #0f766e;
+  --accent-soft: rgba(13, 148, 136, 0.09);
+  --accent-line: rgba(13, 148, 136, 0.35);
+
+  --ok: #16a34a;
+  --warn: #b45309;
+  --err: #dc2626;
+
+  --shadow-1: 0 1px 2px rgba(20, 24, 32, 0.06);
+  --shadow-2: 0 10px 34px rgba(20, 24, 32, 0.1);
+  --grid-line: rgba(15, 18, 24, 0.055);
+  --glow: radial-gradient(ellipse 55% 42% at 50% 0%, rgba(13, 148, 136, 0.05), transparent 70%);
+}
