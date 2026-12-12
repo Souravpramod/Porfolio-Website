@@ -6,7 +6,9 @@ import {
   certifications as staticCerts,
 } from '../data/content.js';
 
-const BASE = '/api';
+const BASE = (
+  import.meta.env.VITE_API_URL || '/api'
+).replace(/\/+$/, '');
 
 async function request(path, { fallback = null, method = 'GET', body } = {}) {
   try {
